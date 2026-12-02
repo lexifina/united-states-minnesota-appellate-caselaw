@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of Minnesota
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Minnesota, United States, which global-law reads at `united-states/minnesota-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Minnesota, United States, which global-law reads at `united-states/minnesota/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of Minnesota in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 12,278 decisions from 1983-12-07 to the end of the source (N.W.2d).
